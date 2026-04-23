@@ -1,0 +1,8 @@
+CMakeFiles/
+CMakeCache.txt
+code
+test_input.txt
+*.o
+*.out
+cmake_install.cmake
+Makefile.bak
